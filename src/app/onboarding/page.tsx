@@ -1,8 +1,16 @@
+import { Suspense } from "react";
+import type { Metadata } from "next";
+import { OnboardingWizard } from "@/components/onboarding/onboarding-wizard";
+import { CardSkeleton } from "@/components/shared/loading-skeleton";
+
+export const metadata: Metadata = {
+  title: "Onboarding",
+};
+
 export default function OnboardingPage() {
   return (
-    <div className="mx-auto max-w-3xl px-4 py-16">
-      <h1 className="font-display text-3xl font-semibold tracking-tight">Onboarding</h1>
-      <p className="mt-2 text-muted-foreground">The onboarding wizard will be built next.</p>
-    </div>
+    <Suspense fallback={<div className="mx-auto max-w-5xl px-4 py-12"><CardSkeleton /></div>}>
+      <OnboardingWizard />
+    </Suspense>
   );
 }
