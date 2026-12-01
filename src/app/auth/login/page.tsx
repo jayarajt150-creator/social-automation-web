@@ -1,8 +1,8 @@
+import type { Metadata } from "next";
+import { AuthForm } from "@/components/auth/auth-form";
+
+export const metadata: Metadata = { title: "Log in" };
+
 export default function LoginPage() {
-  return (
-    <div className="mx-auto max-w-md px-4 py-16">
-      <h1 className="font-display text-3xl font-semibold tracking-tight">Log in</h1>
-      <p className="mt-2 text-muted-foreground">Auth screens are coming next.</p>
-    </div>
-  );
+  return <AuthForm mode="login" />;
 }
