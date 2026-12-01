@@ -1,8 +1,14 @@
+import { Suspense } from "react";
+import type { Metadata } from "next";
+import { ContentView } from "@/components/content/content-view";
+import { TableSkeleton } from "@/components/shared/loading-skeleton";
+
+export const metadata: Metadata = { title: "Content" };
+
 export default function ContentPage() {
   return (
-    <div className="space-y-2">
-      <h1 className="font-display text-3xl font-semibold tracking-tight">Content library</h1>
-      <p className="text-muted-foreground">Content library is coming next.</p>
-    </div>
+    <Suspense fallback={<TableSkeleton />}>
+      <ContentView />
+    </Suspense>
   );
 }

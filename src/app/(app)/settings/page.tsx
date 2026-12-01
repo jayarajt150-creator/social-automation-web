@@ -1,8 +1,8 @@
+import type { Metadata } from "next";
+import { SettingsView } from "@/components/settings/settings-view";
+
+export const metadata: Metadata = { title: "Settings" };
+
 export default function SettingsPage() {
-  return (
-    <div className="space-y-2">
-      <h1 className="font-display text-3xl font-semibold tracking-tight">Settings</h1>
-      <p className="text-muted-foreground">Settings are coming next.</p>
-    </div>
-  );
+  return <SettingsView />;
 }
