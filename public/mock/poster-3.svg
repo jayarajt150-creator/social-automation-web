@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="627" viewBox="0 0 1200 627">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#7c3aed"/><stop offset="100%" stop-color="#2e1065"/></linearGradient></defs>
+  <rect fill="url(#g)" width="1200" height="627"/>
+  <circle cx="980" cy="120" r="180" fill="#a78bfa" opacity="0.18"/>
+  <text x="72" y="180" fill="#ecfdf5" font-size="52" font-family="Arial" font-weight="700">Social Automation</text>
+  <text x="72" y="260" fill="#d1fae5" font-size="34" font-family="Arial">LinkedIn post preview</text>
+  <text x="72" y="540" fill="#a7f3d0" font-size="28" font-family="Arial">YOUR NAME | BRAND</text>
+</svg>
